@@ -4,7 +4,7 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * TODO (estudiante): completar buscarPorNombre().
+ *TODO (estudiante): completar buscarPorNombre().
  * <p>
  * Regla de negocio: la agenda guarda un único contacto por nombre. Buscar
  * por nombre debe ser inmediato, sin recorrer nada (por eso usamos HashMap).
